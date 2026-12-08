@@ -45,24 +45,24 @@ uv self update
 Создаём директорию проекта и инициализируем его следующим образом:
 
 ```bash
-mkdir ml-ops
-cd ml-ops
+mkdir python-project-guide
+cd python-project-guide
 uv init --python 3.11
 ```
 
 Или аналогичной командой:
 ```bash
-uv init ml-ops --python 3.11
+uv init python-project-guide --python 3.11
 ```
 Проект будет иметь следующую структуру: 
 ```text
-ml-ops
+python-project-guide
 ├── .git
 ├── .python-version
 ├── README.md
 ├── pyproject.toml
 └── src
-    └── ml_ops
+    └── python_project_guide
         └── __init__.py
 ```
 Флаг `--python` позволяет нам определить версию интепретатора python для нашего проекта. Информация о точной версии python будет храниться в 
@@ -80,7 +80,7 @@ ml-ops
 Сырой pyproject.toml (без зависимостей) выглядит примерно следующим обрзом:
 ```text
 [project]
-name = "ml-ops"
+name = "python-project-guide"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -91,7 +91,7 @@ requires-python = ">=3.11"
 dependencies = []
 
 [project.scripts]
-ml-ops = "ml_ops:main"
+python-project-guide = "python_project_guide:main"
 
 [build-system]
 requires = ["uv_build>=0.12.13,<0.13.0"]
@@ -104,13 +104,13 @@ build-backend = "uv_build"
 Если проект представляет собой небольшой самостоятельный скрипт или приложение, можно использовать другие режимы инициализации. 
 Например:
 ```bash
-uv init --no-package ml-ops
+uv init --no-package python-project-guide
 ```
 Всё то же самое, но без информации о build-system
 
 Или 
 ```bash
-uv init --bare ml-ops
+uv init --bare python-project-guide
 ```
 
 Создаётся только `pyproject.toml` c минимальным описанием. 

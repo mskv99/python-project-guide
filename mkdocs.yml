@@ -7,7 +7,9 @@ theme:
     - navigation.sections
     - search.suggest
 nav: 
-  - Введение: index.md
-  - Виртуальные окружения, зависимости: deps.md
+  - Introduction: index.md
+  - Virtual Environments and Dependencies:
+      - uv: deps/uv.md
+      - conda: deps/conda.md
   - Jupyter: jupyter.md
-  - Работа с Git: git.md
+  - Git: git.md
