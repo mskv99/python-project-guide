@@ -1,0 +1,16 @@
+site_name: Стандарты разработки на Python
+theme:
+  name: readthedocs
+  language: ru
+  features:
+    - content.code.copy
+    - navigation.sections
+    - search.suggest
+nav: 
+  - Введение: index.md
+  - Виртуальные окружения, зависимости: deps.md
+  - Jupyter: jupyter.md
+  - Code-style и линтеры: code-style.md
+  - Работа с Git: git.md
+  - Docker: docker.md
+
