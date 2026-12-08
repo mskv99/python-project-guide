@@ -1,0 +1,14 @@
+__pycache__/
+# Ignore IDE configurations
+.idea/
+
+# Ignore Python compiled files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Ignore systen files
+*.DS_Store
+
+# local virtual enviroments
+.venv/
