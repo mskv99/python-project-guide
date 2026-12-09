@@ -31,3 +31,5 @@
 - `Logging`
 - `CI/CD`
 - `Docker`
+
+[Ссылка на документацию](https://mskv99.github.io/python-project-guide/)

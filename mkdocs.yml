@@ -12,4 +12,10 @@ nav:
       - uv: deps/uv.md
       - conda: deps/conda.md
   - Jupyter: jupyter.md
-  - Git: git.md
+  - Git:
+      - Объединение веток (merge и rebase): git/merge-rebase.md
+      - Синхронизация с удалённым репозиторием (fetch и pull): git/fetch-pull.md
+      - Работа в команде: git/team-work.md
+  - Code style:
+      - naming: code-style/naming.md
+      - formatting: code-style/ruff.md
